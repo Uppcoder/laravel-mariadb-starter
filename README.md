@@ -30,6 +30,9 @@ clones the repository, runs `composer install`, sets an `APP_KEY`, passes the da
 Or set it up by hand: Stacks, Create, the **Laravel + MariaDB** template, and give the Laravel card this repository's
 address (or your fork's).
 
+The full walk-through, with pictures:
+[Deploy a Laravel app with MariaDB, free](https://portal.uppcoder.com/guides/deploy-laravel-mariadb?utm_source=github&utm_medium=repo&utm_campaign=laravel-w48).
+
 ## Run it anywhere else
 
 ```bash
